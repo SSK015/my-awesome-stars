@@ -163,6 +163,7 @@
 - [reverse-engineering](#reverse-engineering)
 - [rust](#rust)
 - [scala](#scala)
+- [science](#science)
 - [scikit-learn](#scikit-learn)
 - [security](#security)
 - [security-tools](#security-tools)
@@ -1708,6 +1709,10 @@
 ## scala 
 
 - [MoRan1607/BigDataGuide](https://github.com/MoRan1607/BigDataGuide) - 大数据学习，从零开始学习大数据，包含大数据学习各阶段学习视频、面试资料
+
+## science 
+
+- [JuliaLang/julia](https://github.com/JuliaLang/julia) - The Julia Programming Language
 
 ## scikit-learn 
 
