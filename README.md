@@ -122,7 +122,7 @@
 - [icl-utk-edu/papi](https://github.com/icl-utk-edu/papi) - 
 - [HustLion/mentohust](https://github.com/HustLion/mentohust) - 接续HustMoon开发的Mentohust，继续更新
 - [NCAR/ParallelIO](https://github.com/NCAR/ParallelIO) - A high-level Parallel I/O Library for structured grid applications
-- [MoatLab/FEMU](https://github.com/MoatLab/FEMU) - FEMU: Accurate, Scalable and Extensible NVMe SSD Emulator (FAST'18)
+- [MoatLab/FEMU](https://github.com/MoatLab/FEMU) - FEMU: Accurate, Scalable and Extensible NVMe SSD Emulator
 - [uclasystem/canvas](https://github.com/uclasystem/canvas) - Canvas: Isolated and Adaptive Swapping for Multi-Applications on Remote Memory
 - [jmrosinski/GPTL](https://github.com/jmrosinski/GPTL) - General Purpose Timing Library
 - [Unidata/netcdf-c](https://github.com/Unidata/netcdf-c) - Official GitHub repository for netCDF-C libraries and utilities.
@@ -609,7 +609,7 @@
 - [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis) - LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-f
 - [MoveCloudROY/ecs-agent](https://github.com/MoveCloudROY/ecs-agent) - An Entity-Component-System architecture for composable AI agents.
 - [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) - An autonomous agent that conducts deep research on any data using any LLM providers
-- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) - 3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - [SSK015/Hachimiku](https://github.com/SSK015/Hachimiku) - 
 - [facebookresearch/dlrm](https://github.com/facebookresearch/dlrm) - An implementation of a deep learning recommendation model (DLRM)
 - [anthropics/skills](https://github.com/anthropics/skills) - Public repository for Agent Skills
